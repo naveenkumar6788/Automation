@@ -1,0 +1,21 @@
+TestCaseID,TestDataID,Username,Password,ExpectedResult,ExpectedMessage,Description
+TC-LOGIN-001,TD001,standard_user,secret_sauce,Success,,Valid standard user login
+TC-LOGIN-002,TD002,standard_user,wrong_password,Failure,Epic sadface: Username and password do not match any user in this service,Invalid password login
+TC-LOGIN-003,TD003,,secret_sauce,Failure,Epic sadface: Username is required,Empty username login
+TC-LOGIN-004,TD004,standard_user,,Failure,Epic sadface: Password is required,Empty password login
+TC-LOGIN-005,TD005,,,Failure,Epic sadface: Username is required,Empty username and password
+TC-LOGIN-006,TD006,invalid_user,secret_sauce,Failure,Epic sadface: Username and password do not match any user in this service,Invalid username login
+TC-LOGIN-007,TD007,invalid_user,wrong_password,Failure,Epic sadface: Username and password do not match any user in this service,Invalid username and password
+TC-LOGIN-008,TD008,locked_out_user,secret_sauce,Failure,"Epic sadface: Sorry, this user has been locked out.",Locked out user login
+TC-LOGIN-009,TD009,problem_user,secret_sauce,Success,,Valid problem user login
+TC-LOGIN-010,TD010,performance_glitch_user,secret_sauce,Success,,Valid performance glitch user login
+TC-LOGIN-011,TD011,error_user,secret_sauce,Success,,Valid error user login
+TC-LOGIN-012,TD012,visual_user,secret_sauce,Success,,Valid visual user login
+TC-LOGIN-013,TD013, STANDARD_USER ,secret_sauce,Failure,Epic sadface: Username and password do not match any user in this service,Username with uppercase and surrounding spaces
+TC-LOGIN-014,TD014,standard_user, SECRET_SAUCE ,Failure,Epic sadface: Username and password do not match any user in this service,Password with surrounding spaces
+TC-LOGIN-015,TD015,standard_user,secret,Failure,Epic sadface: Username and password do not match any user in this service,Short incorrect password
+TC-LOGIN-016,TD016,standard_user,secret_sauce123,Failure,Epic sadface: Username and password do not match any user in this service,Incorrect password with extra characters
+TC-LOGIN-017,TD017,standard_user,123456,Failure,Epic sadface: Username and password do not match any user in this service,Numeric incorrect password
+TC-LOGIN-018,TD018,   ,secret_sauce,Failure,Epic sadface: Username and password do not match any user in this service,Username containing spaces only
+TC-LOGIN-019,TD019,standard_user,   ,Failure,Epic sadface: Username and password do not match any user in this service,Password containing spaces only
+TC-LOGIN-020,TD020,standard_user,secret_sauce,Success,,Verify login after refreshing login page
