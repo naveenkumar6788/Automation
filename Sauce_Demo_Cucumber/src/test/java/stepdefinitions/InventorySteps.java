@@ -14,13 +14,13 @@ public class InventorySteps {
 
     @Then("user should see {int} products")
     public void product_count(int count){
-        int act_count=ApplicationHooks.driver.findElements(By.xpath("//div[@data-test='inventory_container']")).size();
+        int act_count=ApplicationHooks.driver.findElements(By.className("inventory_item")).size();
         Assert.assertEquals(count,act_count);
     }
 
     @Then("user should see product names")
     public void prod_names() {
-        int act_count = ApplicationHooks.driver.findElements(By.xpath("//*[@class=inventory_item_name]")).size();
-        Assert.assertEquals(act_count, 6);
+        int act_count = ApplicationHooks.driver.findElements(By.className("inventory_item_name")).size();
+        Assert.assertEquals(6, act_count);
     }
 }

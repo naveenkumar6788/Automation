@@ -5,7 +5,7 @@ Feature: Inventory Page Functionality
     When enter the username "standard_user" and password "secret_sauce"
     And user click on the login button
 
-  @Title
+#   @Title
   Scenario: verify invenory title page
     Then user should see the inventory page title "Products"
 
